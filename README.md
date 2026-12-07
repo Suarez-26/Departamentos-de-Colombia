@@ -1,7 +1,32 @@
-Estoy usando una herramienta en linea para poder marcar las cordenadas de la imagen con facilidad.
+# 🗺️ Departamentos de Colombia — Mapa Interactivo HTML
 
-Olvide hacer los commits de inicio, no volvera a pasar.
+Versión principal del proyecto web estático con mapa interactivo de Colombia y páginas dedicadas a **Amazonas**, **Meta** y **Santander** (cultura, gastronomía, sitios turísticos y galerías de imágenes).
 
-Resalte los botones interactuables en la imagen para mas orden.
+> Esta es la **versión canónica** del ejercicio (sustituye a la copia preliminar [`Departamentos-de-colombia-html`](https://github.com/Suarez-26/Departamentos-de-colombia-html)).
 
-Pagina web principal: http://127.0.0.1:3000/index.html (el link no funciona si el codigo no esta abierto primero. No supe como hacerlo funcionar)
+## 📂 Contenido principal
+
+- `index.html`: mapa interactivo (`<map>` / `<area>`) con zonas destacadas.
+- `amazonas.html`, `meta.html`, `santander.html`: páginas detalladas por departamento.
+- `images/`: mapa base y galerías organizadas por departamento.
+
+## 🚀 Cómo ejecutarlo localmente
+
+### Opción 1: Abrir directamente
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/Suarez-26/Departamentos-de-Colombia.git
+   cd Departamentos-de-Colombia
+   ```
+2. Abre `index.html` directamente en tu navegador.
+
+### Opción 2: Servidor estático local
+```bash
+python -m http.server 8000
+```
+Luego abre `http://localhost:8000/index.html` en tu navegador (o usa **Live Server** en VS Code).
+
+## 📝 Notas de desarrollo
+
+- Se utilizó una herramienta de mapeo de coordenadas (`<area shape="poly">`) para delimitar las zonas interactivas del mapa.
+- Se resaltaron los departamentos interactivos en la imagen principal para facilitar la navegación.
